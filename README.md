@@ -1,107 +1,121 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:17384A,100:32D6A0&height=240&section=header&text=Vikash%20Kumar%20Pandit&fontSize=46&fontColor=F4FFF9&fontAlignY=38&desc=COMPUTER%20SCIENCE%20%7C%20DATA%20%7C%20AI%20%7C%20SOFTWARE&descAlignY=60&descSize=13&animation=fadeIn" width="100%" alt="Vikash Kumar Pandit — Computer Science, Data, AI, and Software" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F5F1E8,48:E8DDC9,100:B96E4A&height=250&section=header&text=Vikash%20Kumar%20Pandit&fontSize=48&fontColor=24231F&fontAlignY=38&desc=RESEARCH%20%20%7C%20%20AI%20%20%7C%20%20DATA%20%20%7C%20%20PRODUCT&descAlignY=59&descSize=13&descColor=80513A&animation=fadeIn" width="100%" alt="Vikash Kumar Pandit — Research, AI, Data, Product" />
 
-<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=63E6BE&center=true&vCenter=true&width=760&lines=Computer+Science+%26+Data+Analytics+Student;Building+AI-powered+applications;Exploring+data+through+Python;Turning+ideas+into+working+software" alt="Computer Science and Data Analytics student; building AI-powered applications; exploring data through Python" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=DM+Mono&weight=400&size=16&duration=3000&pause=1000&color=96553A&center=true&vCenter=true&width=760&lines=Computer+Science+%26+Data+Analytics+student;I+build+intelligent+systems+for+ambitious+ideas;Turning+experiments+into+useful+software;Learning+by+building%2C+iterating%2C+and+sharing" alt="Computer Science and Data Analytics student building useful software" />
 
 <br/>
 
-<a href="https://github.com/vikash-kumar-pandit"><img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github&logoColor=63E6BE" alt="GitHub profile" /></a>
-<a href="https://github.com/vikash-kumar-pandit?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-111827?style=for-the-badge&logo=github&logoColor=A78BFA" alt="Explore projects" /></a>
-<a href="https://github.com/vikash-kumar-pandit?tab=overview"><img src="https://img.shields.io/badge/Location-Bihar%2C%20India-111827?style=for-the-badge&logo=googlemaps&logoColor=63E6BE" alt="Based in Bihar, India" /></a>
+<a href="https://github.com/vikash-kumar-pandit"><img src="https://img.shields.io/badge/GitHub-Profile-EEE8DC?style=for-the-badge&logo=github&logoColor=665F50" alt="GitHub profile" /></a>
+<a href="https://github.com/vikash-kumar-pandit?tab=repositories"><img src="https://img.shields.io/badge/Selected-Projects-E8DDC9?style=for-the-badge&logo=github&logoColor=96553A" alt="Selected projects" /></a>
+<a href="https://github.com/vikash-kumar-pandit?tab=overview"><img src="https://img.shields.io/badge/Bihar-India-E9EBDD?style=for-the-badge&logo=googlemaps&logoColor=657052" alt="Based in Bihar, India" /></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=vikash-kumar-pandit&label=PROFILE+VISITORS&color=32D6A0&style=flat-square" alt="Profile visitor count" />
+<img src="https://komarev.com/ghpvc/?username=vikash-kumar-pandit&label=PROFILE+VISITORS&color=8D7056&style=flat-square" alt="Profile visitor count" />
 
 </div>
 
 ---
 
-## 👋 About Me
+## About
 
-I'm **Vikash Kumar Pandit**, a Computer Science and Data Analytics student based in Bihar. I enjoy building practical software and exploring how AI and data can make useful products better.
+I'm **Vikash Kumar Pandit**, a Computer Science and Data Analytics student in Bihar, India. I build across software, AI, and data—with a focus on making ideas useful beyond the experiment.
 
-- 🤖 Interested in AI-powered applications, Python, and data analysis.
-- 🧩 I like working across the stack, from APIs and background jobs to interactive interfaces.
-- 📈 My projects include content-processing tools, civic technology concepts, and data workflows.
-- 🌱 I learn by building, experimenting, and improving one project at a time.
+I enjoy moving from understanding a problem to shaping a practical solution: exploring the data, building the system, and refining the product along the way.
 
----
-
-## 🧰 Technology Toolkit
-
-### Languages
-
-<img src="https://skillicons.dev/icons?i=python,javascript" alt="Python and JavaScript" />
-
-### Web & Backend
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,django,fastapi" alt="React, Next.js, Django, and FastAPI" />
-
-### Data, AI & Infrastructure
-
-<img src="https://skillicons.dev/icons?i=postgres,redis,docker,opencv" alt="PostgreSQL, Redis, Docker, and OpenCV" />
-
-**Also used:** Celery · Pandas · NumPy · Plotly · Jupyter · SQLite · Whisper · Groq
+| Understand the problem | Design for reality | Make ideas tangible |
+| :--- | :--- | :--- |
+| Explore the context and the signal in the data. | Think about useful, maintainable software. | Turn experiments into tools people can try. |
 
 ---
 
-## 🚀 Featured Projects
+## Toolkit for the whole loop
 
-### [01 · ContentFlow AI](https://github.com/vikash-kumar-pandit/contentflow-ai)
+| 01 · Intelligence | 02 · Systems | 03 · Product | 04 · Practice |
+| :--- | :--- | :--- | :--- |
+| Python · Pandas · NumPy · Plotly · Whisper · OpenCV | Django · FastAPI · Celery · Redis · PostgreSQL | React · Next.js · JavaScript | Git · GitHub · Docker · Jupyter · SQLite |
 
-A full-stack platform for processing videos into content for multiple formats, with AI-assisted workflows and live progress updates.
+---
 
-`Django` `React` `Celery` `Redis` `Whisper` `OpenCV`
+## Ideas, taken all the way
 
-### [02 · Citizen OS](https://github.com/vikash-kumar-pandit/citizen-os)
+A selection of projects across AI applications, data exploration, and practical automation.
 
-An AI-powered citizen intelligence platform concept. **Currently under development.**
-
-`Next.js` `FastAPI` `PostgreSQL` `Docker`
-
-### [03 · Superstore Data Analysis](https://github.com/vikash-kumar-pandit/Superstore_data_analysis)
-
-A notebook-based exploration of sales, profit, customer segments, discounts, and trends, with interactive visualizations.
-
-`Python` `Jupyter` `Pandas` `Plotly`
-
-### [04 · Real Estate Scraping](https://github.com/vikash-kumar-pandit/Real-Estate-Scrapping)
-
-A listing-data workflow that extracts property details, standardizes prices, and keeps timestamped history for analysis.
-
-`Python` `BeautifulSoup` `Pandas` `ScraperAPI`
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>01 / AI · VIDEO WORKFLOW</sub><br/><br/>
+      <strong><a href="https://github.com/vikash-kumar-pandit/contentflow-ai">ContentFlow AI</a></strong><br/><br/>
+      A full-stack platform that transforms video into content for multiple formats, with AI-assisted processing and live progress updates.<br/><br/>
+      <code>Django</code> <code>React</code> <code>Celery</code> <code>Redis</code> <code>Whisper</code>
+    </td>
+    <td width="50%" valign="top">
+      <sub>02 / CIVIC TECHNOLOGY · IN DEVELOPMENT</sub><br/><br/>
+      <strong><a href="https://github.com/vikash-kumar-pandit/citizen-os">Citizen OS</a></strong><br/><br/>
+      An AI-powered citizen intelligence platform concept, currently under development.<br/><br/>
+      <code>Next.js</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Docker</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>03 / DATA · EXPLORATION</sub><br/><br/>
+      <strong><a href="https://github.com/vikash-kumar-pandit/Superstore_data_analysis">Superstore Data Analysis</a></strong><br/><br/>
+      A notebook exploring sales, profitability, customer segments, discounts, and time trends with interactive visualizations.<br/><br/>
+      <code>Python</code> <code>Jupyter</code> <code>Pandas</code> <code>Plotly</code>
+    </td>
+    <td width="50%" valign="top">
+      <sub>04 / DATA · AUTOMATION</sub><br/><br/>
+      <strong><a href="https://github.com/vikash-kumar-pandit/Real-Estate-Scrapping">Real Estate Scraping</a></strong><br/><br/>
+      A property-listing data workflow with price normalization and timestamped history for later analysis.<br/><br/>
+      <code>Python</code> <code>BeautifulSoup</code> <code>Pandas</code>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
 
-<a href="https://github.com/vikash-kumar-pandit?tab=repositories"><img src="https://img.shields.io/badge/VIEW%20ALL%20REPOSITORIES-32D6A0?style=for-the-badge&logo=github&logoColor=0B1020" alt="View all repositories" /></a>
+<a href="https://github.com/vikash-kumar-pandit?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-9B5B3D?style=for-the-badge&logo=github&logoColor=FFF9EF" alt="Explore all projects" /></a>
 
 </div>
 
 ---
 
-## 📊 GitHub Overview
+## Learning in progress
+
+I keep learning alongside building—strengthening my foundations in computer science, exploring AI and data workflows, and gaining experience by taking projects from idea to implementation.
+
+## Questions worth building around
+
+- **Useful AI:** How can intelligent tools make everyday workflows more helpful?
+- **Data into decisions:** How can analysis turn raw information into clear next steps?
+- **Software that lasts:** How can applications stay understandable as they grow?
+
+---
+
+## GitHub activity
 
 <div align="center">
 
-<a href="https://github.com/vikash-kumar-pandit"><img height="170" src="https://github-readme-stats.vercel.app/api?username=vikash-kumar-pandit&show_icons=true&rank_icon=github&hide_border=true&theme=transparent&title_color=63E6BE&icon_color=A78BFA&text_color=C9D1D9" alt="GitHub profile statistics" /></a>
-<a href="https://github.com/vikash-kumar-pandit"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vikash-kumar-pandit&layout=compact&hide_border=true&theme=transparent&title_color=63E6BE&text_color=C9D1D9" alt="Most used languages" /></a>
+<a href="https://github.com/vikash-kumar-pandit"><img height="165" src="https://github-readme-stats.vercel.app/api?username=vikash-kumar-pandit&show_icons=true&rank_icon=github&hide_border=true&bg_color=F5F1E8&title_color=96553A&icon_color=728064&text_color=38362F" alt="GitHub profile statistics" /></a>
+<a href="https://github.com/vikash-kumar-pandit"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vikash-kumar-pandit&layout=compact&hide_border=true&bg_color=F5F1E8&title_color=96553A&text_color=38362F" alt="Most used languages" /></a>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vikash-kumar-pandit&bg_color=0b1020&color=c9d1d9&line=32d6a0&point=a78bfa&area=true&hide_border=true" width="96%" alt="GitHub contribution activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vikash-kumar-pandit&bg_color=f5f1e8&color=38362f&line=9b5b3d&point=728064&area=true&hide_border=true" width="96%" alt="GitHub contribution activity graph" />
 
 </div>
 
 ---
 
-## 🤝 Connect
+## Connect
 
-Want to explore a project or share an idea? Find me on [GitHub](https://github.com/vikash-kumar-pandit) or browse my [repositories](https://github.com/vikash-kumar-pandit?tab=repositories).
+Open to learning, sharing ideas, and exploring practical projects. [Find me on GitHub](https://github.com/vikash-kumar-pandit) or [browse all repositories](https://github.com/vikash-kumar-pandit?tab=repositories).
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1020,100:17384A&height=70&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F5F1E8,100:E8DDC9&height=78&section=footer" width="100%" alt="" />
+
+<sub>Built with curiosity, one idea at a time.</sub>
 
 </div>
