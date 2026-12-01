@@ -40,9 +40,11 @@ I also use AI tools in my development workflow. My focus is to understand the co
 
 ## 02 / Toolkit
 
-| Intelligence & data | Backend & systems | Product & practice |
-| :--- | :--- | :--- |
-| Python · Pandas · NumPy · Jupyter · Plotly · Prophet · OpenCV | Django · FastAPI · Celery · Redis · PostgreSQL · SQLite | React · Next.js · JavaScript · Docker · Git · GitHub |
+<div align="center">
+
+<img src="./assets/skills-card.svg" width="100%" alt="Skills card: AI and data, backend, product development, and tools used in my public projects." />
+
+</div>
 
 <sub>Technologies reflected in the repositories below; always learning beyond the current stack.</sub>
 
@@ -113,9 +115,36 @@ GitHub's native contribution calendar is shown just below this portfolio on my p
 
 ---
 
-## 06 / Find me
+## 06 / GitHub analysis
 
-Interested in the work or have an idea to explore? [Connect on GitHub](https://github.com/vikash-kumar-pandit) · [Browse repositories](https://github.com/vikash-kumar-pandit?tab=repositories) · [View this profile's source](https://github.com/vikash-kumar-pandit/vikash-kumar-pandit) · [Portfolio site source](https://github.com/vikash-kumar-pandit/portfolio)
+<div align="center">
+
+<a href="https://github.com/vikash-kumar-pandit"><img src="./assets/github-analysis.svg" width="100%" alt="GitHub project analysis: six public repositories, four featured builds, 9,994 Superstore sales records, and two cities covered in the property data experiment." /></a>
+
+</div>
+
+<sub>Static, repository-backed project metrics. GitHub's native contribution calendar appears below this profile README.</sub>
+
+---
+
+## 07 / Connection card
+
+<div align="center">
+
+<a href="https://github.com/vikash-kumar-pandit"><img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-EEE9DF?style=for-the-badge&logo=github&logoColor=514B40" alt="GitHub — explore my work" /></a>
+<a href="https://www.linkedin.com/in/vikash-kumar-pandit-71b149350"><img src="https://img.shields.io/badge/LinkedIn-Connect-DFEAF0?style=for-the-badge&logo=linkedin&logoColor=286A8A" alt="LinkedIn — connect with me" /></a>
+<a href="https://portfoliyo-khaki.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20my%20site-E8DDCC?style=for-the-badge&logo=vercel&logoColor=87513A" alt="Visit my personal portfolio" /></a>
+<a href="mailto:vikashkumarpandit712@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-F0E2D9?style=for-the-badge&logo=gmail&logoColor=9B4B3F" alt="Email Vikash Kumar Pandit" /></a>
+
+</div>
+
+Interested in the work or have an idea to explore? Connect on [LinkedIn](https://www.linkedin.com/in/vikash-kumar-pandit-71b149350), visit my [personal portfolio](https://portfoliyo-khaki.vercel.app/), or [send me an email](mailto:vikashkumarpandit712@gmail.com).
+
+---
+
+## 08 / Find me
+
+[Browse repositories](https://github.com/vikash-kumar-pandit?tab=repositories) · [View this profile's source](https://github.com/vikash-kumar-pandit/vikash-kumar-pandit)
 
 <div align="center">
 
