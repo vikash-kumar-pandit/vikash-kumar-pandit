@@ -103,18 +103,13 @@ A few learning-in-public projects across AI applications, data exploration, and 
 
 ---
 
-## 05 / GitHub activity
+## 05 / Evidence in the work
 
-<div align="center">
+| 4 featured builds | 9,994 sales records | 2 target cities |
+| :---: | :---: | :---: |
+| Across software, AI, data, and automation | In the Superstore analysis dataset | In the real-estate scraping experiment |
 
-<a href="https://github.com/vikash-kumar-pandit"><img height="165" src="https://github-readme-stats.vercel.app/api?username=vikash-kumar-pandit&show_icons=true&rank_icon=github&hide_border=true&bg_color=F6F2E9&title_color=87513A&icon_color=73806B&text_color=38362F" alt="GitHub profile statistics" /></a>
-<a href="https://github.com/vikash-kumar-pandit"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vikash-kumar-pandit&layout=compact&hide_border=true&bg_color=F6F2E9&title_color=87513A&text_color=38362F" alt="Most used languages" /></a>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vikash-kumar-pandit&bg_color=f6f2e9&color=38362f&line=9b5b3d&point=73806b&area=true&hide_border=true" width="96%" alt="GitHub contribution activity graph" />
-
-</div>
+GitHub's native contribution calendar is shown just below this portfolio on my profile page.
 
 ---
 
