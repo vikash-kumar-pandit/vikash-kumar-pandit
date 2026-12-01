@@ -1,16 +1,38 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**vikash-kumar-pandit/vikash-kumar-pandit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Vikash Kumar Pandit 👋
 
-Here are some ideas to get you started:
+### Computer Science & Data Analytics Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building projects across AI-powered applications, Python, and data analysis.
+
+</div>
+
+---
+
+## About Me
+
+- 🎓 Computer Science & Data Analytics student based in Bihar.
+- 🧠 Interested in AI, content technology, and turning data into useful insights.
+- 🛠️ I enjoy building end-to-end applications as well as hands-on data projects.
+
+## Featured Projects
+
+| Project | What it does | Technologies |
+| --- | --- | --- |
+| [ContentFlow AI](https://github.com/vikash-kumar-pandit/contentflow-ai) | Full-stack platform that transforms videos into content for multiple formats. | Django, React, Celery, Redis, Whisper |
+| [Citizen OS](https://github.com/vikash-kumar-pandit/citizen-os) | AI-powered citizen intelligence platform (under development). | Next.js, FastAPI, PostgreSQL |
+| [Superstore Data Analysis](https://github.com/vikash-kumar-pandit/Superstore_data_analysis) | Explores sales, profitability, customer segments, and trends with interactive visualizations. | Python, Jupyter, Pandas, Plotly |
+| [Real Estate Scraping](https://github.com/vikash-kumar-pandit/Real-Estate-Scrapping) | Collects and cleans property listing data for analysis. | Python, BeautifulSoup, Pandas |
+
+## Technologies
+
+**Languages:** Python, JavaScript  
+**Backend & AI:** Django, FastAPI, Celery, Redis, OpenCV  
+**Frontend:** React, Next.js  
+**Data:** Pandas, NumPy, Jupyter, Plotly  
+**Tools & databases:** Docker, PostgreSQL, SQLite
+
+---
+
+Thanks for stopping by! Explore [all my repositories](https://github.com/vikash-kumar-pandit?tab=repositories).
